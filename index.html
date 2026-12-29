@@ -1,0 +1,2422 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warung Tanjakan Poni | Sembako Cikalongkulon - Pasucen</title>
+
+  <meta name="description" content="Warung Tanjakan Poni - sembako Cikalongkulon, Kampung Pasucen. Jual beras, minyak goreng, gas LPG 3kg, bumbu racik, Energen, snack, kebutuhan harian. Bisa cek harga, join member, dan hubungi admin via WhatsApp." />
+  <meta name="keywords" content="warung sembako, warung terdekat, sembako Cikalongkulon, Warung Tanjakan Poni, Pasucen, Suyadi, Cianjur, gas LPG 3kg, beras murah, minyak goreng, bumbu racik, Energen, warung Sembako Cikalong" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://DOMAIN_ANDA/" />
+
+  <meta property="og:title" content="Warung Tanjakan Poni | Sembako Cikalongkulon" />
+  <meta property="og:description" content="Sembako lengkap, harga bersahabat. Cek katalog, harga minggu ini, join member, dan hubungi admin." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://DOMAIN_ANDA/" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "GroceryStore",
+    "name": "Warung Tanjakan Poni",
+    "description": "Warung sembako di Kampung Pasucen, Cikalongkulon, Cianjur. Menyediakan beras, minyak, gas LPG, bumbu, minuman, dan kebutuhan harian.",
+    "url": "https://DOMAIN_ANDA/",
+    "telephone": "+6281234567890",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Kampung Pasucen",
+      "addressLocality": "Cikalongkulon",
+      "addressRegion": "Jawa Barat",
+      "addressCountry": "ID"
+    },
+    "areaServed": ["Cikalongkulon", "Pasucen", "Cianjur"],
+    "priceRange": "Rp"
+  }
+  </script>
+
+  <style>
+    :root {
+      --yellow: #ffc93c;
+      --yellow-dark: #f0b400;
+      --black: #191919;
+      --white: #ffffff;
+      --gray: #f6f6f6;
+      --line: #e8e8e8;
+      --shadow: 0 10px 30px rgba(0,0,0,.08);
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--white);
+      color: var(--black);
+      line-height: 1.5;
+    }
+
+    img { max-width: 100%; }
+    a { color: inherit; }
+    .hidden { display: none !important; }
+
+    .container {
+      width: min(1180px, calc(100% - 28px));
+      margin: 0 auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      background: rgba(255,255,255,.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .brand-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--yellow), #ffe28a);
+      display: grid;
+      place-items: center;
+      font-size: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    nav a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #444;
+      padding: 8px 10px;
+      border-radius: 10px;
+    }
+
+    nav a:hover { background: #fff7dd; color: #000; }
+
+    .header-actions {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      border: 0;
+      cursor: pointer;
+      padding: 11px 16px;
+      border-radius: 12px;
+      font-weight: 700;
+      transition: .18s transform ease, .18s opacity ease;
+    }
+
+    .btn:hover { transform: translateY(-1px); opacity: .95; }
+    .btn-yellow { background: var(--yellow); color: #111; }
+    .btn-dark { background: #111; color: #fff; }
+    .btn-light { background: #f1f1f1; color: #111; }
+    .btn-small { padding: 8px 11px; font-size: 13px; border-radius: 10px; }
+
+    .hamburger {
+      display: none;
+      border: 0;
+      background: var(--yellow);
+      border-radius: 12px;
+      width: 42px;
+      height: 42px;
+      font-size: 22px;
+      cursor: pointer;
+    }
+
+    main { padding-bottom: 40px; }
+
+    .section {
+      padding: 34px 0;
+    }
+
+    .section h2 {
+      margin: 0 0 14px;
+      font-size: clamp(24px, 3vw, 38px);
+    }
+
+    .banner {
+      position: relative;
+      min-height: 340px;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      background: #fff8e3;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .banner-slide {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      transition: opacity .6s ease;
+    }
+
+    .banner-slide.active { opacity: 1; }
+
+    .banner-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(255,255,255,.94), rgba(255,255,255,.62), rgba(255,255,255,.15));
+    }
+
+    .banner-content {
+      position: relative;
+      z-index: 2;
+      padding: 40px 0;
+    }
+
+    .banner-content h1 {
+      margin: 0;
+      font-size: clamp(30px, 5vw, 62px);
+      line-height: 1.05;
+      max-width: 720px;
+    }
+
+    .banner-content p {
+      font-size: clamp(16px, 2vw, 22px);
+      color: #444;
+      max-width: 720px;
+    }
+
+    .search-wrap {
+      position: relative;
+      margin-top: 18px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search-wrap input {
+      flex: 1;
+      min-width: min(480px, 100%);
+      border: 1px solid #ddd;
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 16px;
+      outline: none;
+      box-shadow: var(--shadow);
+    }
+
+    .suggestions {
+      position: absolute;
+      top: calc(100% + 8px);
+      left: 0;
+      right: 0;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      z-index: 30;
+    }
+
+    .suggestion-item {
+      padding: 11px 14px;
+      border-bottom: 1px solid #f1f1f1;
+      cursor: pointer;
+    }
+
+    .suggestion-item:hover { background: #fff8df; }
+    .suggestion-item small { color: #666; display: block; }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 16px;
+    }
+
+    .card h3 { margin: 0 0 8px; font-size: 18px; }
+    .card p { margin: 0; color: #555; }
+
+    .chip-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 14px 0 20px;
+    }
+
+    .chip {
+      border: 0;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: #fff7dd;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .chip.active, .chip:hover {
+      background: var(--yellow);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .product-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-media {
+      height: 130px;
+      display: grid;
+      place-items: center;
+      background: #fffdf3;
+      overflow: hidden;
+    }
+
+    .product-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .product-media .ph { font-size: 42px; }
+
+    .product-body {
+      padding: 13px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .product-body h4 {
+      margin: 0;
+      font-size: 16px;
+      min-height: 42px;
+    }
+
+    .price {
+      color: #b58900;
+      font-weight: 900;
+      font-size: 18px;
+    }
+
+    .muted { color: #777; font-size: 12px; }
+
+    .product-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: auto;
+      flex-wrap: wrap;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    .gallery-item {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      min-height: 160px;
+      background: #fafafa;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .map-box {
+      min-height: 340px;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      background: #f7f7f7;
+    }
+
+    .map-box iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 340px;
+      border: 0;
+    }
+
+    .form-grid {
+      display: grid;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 12px 13px;
+      font-size: 15px;
+      outline: none;
+      background: #fff;
+    }
+
+    textarea { min-height: 110px; resize: vertical; }
+
+    footer {
+      background: #101010;
+      color: #ddd;
+      padding: 34px 0;
+      margin-top: 30px;
+    }
+
+    footer .container {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 18px;
+    }
+
+    .modal, .overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 1200;
+      background: rgba(0,0,0,.45);
+      display: grid;
+      place-items: center;
+      padding: 16px;
+    }
+
+    .modal-box, .overlay-box {
+      width: min(980px, 100%);
+      max-height: 92vh;
+      overflow: auto;
+      background: #fff;
+      border-radius: 20px;
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .overlay-box {
+      width: min(1280px, 100%);
+    }
+
+    .overlay-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin: 12px 0;
+    }
+
+    .tab {
+      border: 0;
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-weight: 800;
+      cursor: pointer;
+      background: #f2f2f2;
+    }
+
+    .tab.active { background: var(--yellow); }
+
+    .table-wrap { overflow: auto; border: 1px solid var(--line); border-radius: 14px; }
+    table { width: 100%; border-collapse: collapse; min-width: 760px; background: #fff; }
+    th, td { padding: 10px 11px; border-bottom: 1px solid #eee; text-align: left; vertical-align: top; }
+    th { background: #fff8df; position: sticky; top: 0; }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 18px;
+      transform: translateX(-50%);
+      background: #111;
+      color: #fff;
+      padding: 12px 16px;
+      border-radius: 12px;
+      opacity: 0;
+      pointer-events: none;
+      transition: .2s;
+      z-index: 2000;
+      max-width: min(92vw, 650px);
+    }
+
+    .toast.show { opacity: 1; }
+
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .stat-card {
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: #fffdf4;
+    }
+
+    .alert {
+      padding: 12px 14px;
+      border-radius: 14px;
+      margin: 10px 0;
+      border: 1px solid #ffd75e;
+      background: #fff8dd;
+    }
+
+    .cashier-product-list {
+      display: grid;
+      gap: 8px;
+      margin-top: 10px;
+      max-height: 280px;
+      overflow: auto;
+      padding-right: 4px;
+    }
+
+    .cashier-product-item {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 9px 10px;
+      background: #fff;
+    }
+
+    .thumb {
+      width: 42px;
+      height: 42px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+    }
+
+    @media (max-width: 980px) {
+      .product-grid, .gallery-grid, .cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .split {
+        grid-template-columns: 1fr;
+      }
+
+      footer .container {
+        grid-template-columns: 1fr;
+      }
+
+      .stat-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 760px) {
+      nav {
+        position: fixed;
+        inset: 64px 10px auto 10px;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 12px;
+        display: none;
+        z-index: 1000;
+        box-shadow: var(--shadow);
+      }
+
+      nav.open { display: grid; }
+      .hamburger { display: block; }
+      .banner { min-height: 430px; }
+      .product-grid, .gallery-grid, .cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container header-inner">
+      <a class="brand" href="#beranda">
+        <span class="brand-badge">🛒</span>
+        <span id="brandName">Warung Tanjakan Poni</span>
+      </a>
+
+      <nav id="navLinks">
+        <a href="#beranda">Beranda</a>
+        <a href="#katalog">Katalog</a>
+        <a href="#kategori">Kategori</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#lokasi">Lokasi</a>
+        <a href="#kontak">Kontak</a>
+        <a href="#member">Join Member</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-yellow" id="authBtn" onclick="onAuthClick()">Masuk</button>
+        <button class="hamburger" onclick="toggleNav()">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="beranda">
+      <div class="banner" id="bannerBox"></div>
+
+      <div class="container section">
+        <div class="banner-content" style="padding:0;">
+          <h1 id="heroTitle">Warung Tanjakan Poni</h1>
+          <p id="heroTagline">Sembako lengkap, harga bersahabat.</p>
+
+          <div class="search-wrap">
+            <input id="searchInput" type="text" autocomplete="off"
+              placeholder="Cari: bumbu racik, Energen, beras, gas LPG, minyak goreng..." />
+            <button class="btn btn-yellow" id="searchBtn">Cari Harga</button>
+            <div id="suggestions" class="suggestions hidden"></div>
+          </div>
+        </div>
+
+        <div class="cards" id="infoCards"></div>
+      </div>
+    </section>
+
+    <section id="kategori" class="section">
+      <div class="container">
+        <h2>Kategori</h2>
+        <div class="chip-wrap" id="categoryChips"></div>
+        <div class="cards" id="categoryCards"></div>
+      </div>
+    </section>
+
+    <section id="katalog" class="section">
+      <div class="container">
+        <h2>Katalog & Harga Minggu Ini</h2>
+        <p class="muted">Harga dapat diperbarui setiap minggu. Gunakan pencarian jika ada salah ketik, contoh: “bumbu udah keluar itu racik” tetap bisa muncul.</p>
+
+        <div id="searchInfo" class="muted" style="margin-bottom:12px;"></div>
+        <div class="product-grid" id="productGrid"></div>
+        <div id="productMore" class="muted" style="text-align:center; padding:16px 0;"></div>
+      </div>
+    </section>
+
+    <section id="galeri" class="section">
+      <div class="container">
+        <h2>Galeri</h2>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <section id="lokasi" class="section">
+      <div class="container">
+        <h2>Lokasi & Alamat</h2>
+        <div class="split">
+          <div class="map-box" id="mapBox"></div>
+          <div class="card">
+            <h3 id="locationName">Warung Tanjakan Poni</h3>
+            <p id="locationAddress">Kampung Pasucen, Cikalongkulon, Cianjur, Jawa Barat</p>
+            <p id="locationHours" class="muted"></p>
+            <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:12px;">
+              <a class="btn btn-yellow" id="mapsLink" target="_blank" rel="noopener">Buka Google Maps</a>
+              <a class="btn btn-dark" id="waLocation" target="_blank" rel="noopener">Tanya Lokasi via WA</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak" class="section">
+      <div class="container">
+        <h2>Hubungi Admin</h2>
+        <div class="split">
+          <div class="card">
+            <h3>Kontak cepat</h3>
+            <div id="contactLinks" style="display:grid; gap:10px; margin-top:10px;"></div>
+          </div>
+
+          <div class="card">
+            <h3>Kirim pesan lewat website</h3>
+            <p class="muted">Pesan akan masuk ke admin dan diteruskan ke email notifikasi yang diatur admin.</p>
+
+            <div class="form-grid">
+              <input id="contactName" placeholder="Nama Anda" />
+              <input id="contactContact" placeholder="No WA / HP (opsional)" />
+              <textarea id="contactMessage" placeholder="Contoh: Apakah gas LPG 3kg tersedia hari ini?"></textarea>
+              <button class="btn btn-yellow" onclick="submitContact()">Kirim Pesan</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="member" class="section">
+      <div class="container">
+        <h2>Join Member</h2>
+
+        <div class="split">
+          <div class="card">
+            <h3>Benefit member</h3>
+            <div id="memberBenefits"></div>
+          </div>
+
+          <div class="card" id="registerCard">
+            <h3>Daftar member baru</h3>
+            <p class="muted">Nomor member adalah nomor HP yang aktif di WhatsApp.</p>
+
+            <div class="form-grid">
+              <input id="regName" placeholder="Nama lengkap" />
+              <input id="regPhone" placeholder="No WhatsApp aktif, contoh: 0812xxxx" />
+              <input id="regPassword" type="password" placeholder="Password bebas, minimal 6 karakter" />
+              <input id="regPassword2" type="password" placeholder="Ulangi password" />
+              <button class="btn btn-dark" onclick="submitRegister()">Daftar Member</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div>
+        <h3 id="footerBrand">Warung Tanjakan Poni</h3>
+        <p id="footerDesc">
+          Warung sembako di Kampung Pasucen, Cikalongkulon, Cianjur. Melayani kebutuhan harian:
+          beras, minyak goreng, gula, telur, bumbu racik, Energen, gas LPG 3kg, minuman, snack,
+          dan kebutuhan rumah tangga. Cari kata “warung terdekat”, “sembako Cikalong”, “Pasucen”,
+          “Cikalongkulon”, atau “Warung Tanjakan Poni”.
+        </p>
+      </div>
+      <div>
+        <h3>Informasi</h3>
+        <p id="footerAddress">Alamat: -</p>
+        <p id="footerHours">Jam buka: -</p>
+        <p id="footerSocial">Sosial: -</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="loginModal" class="modal hidden">
+    <div class="modal-box" style="max-width:480px;">
+      <div class="overlay-top">
+        <h3 style="margin:0;">Masuk</h3>
+        <button class="btn btn-light" onclick="closeLogin()">Tutup</button>
+      </div>
+
+      <div class="form-grid">
+        <input id="loginIdentifier" placeholder="No HP / Email" />
+        <input id="loginPassword" type="password" placeholder="Password" />
+        <button class="btn btn-yellow" onclick="submitLogin()">Masuk</button>
+      </div>
+
+      <p class="muted">
+        Belum punya akun member? <a href="#member" onclick="closeLogin()">Daftar member</a>
+      </p>
+    </div>
+  </div>
+
+  <div id="dashboardOverlay" class="overlay hidden">
+    <div class="overlay-box">
+      <div class="overlay-top">
+        <div>
+          <h2 style="margin:0;">Dashboard</h2>
+          <div id="dashUserInfo" class="muted"></div>
+        </div>
+        <button class="btn btn-light" onclick="closeDashboard()">Tutup</button>
+      </div>
+
+      <div class="tabs" id="dashTabs"></div>
+      <div id="dashBody"></div>
+    </div>
+  </div>
+
+  <div id="modalRoot" class="modal hidden">
+    <div class="modal-box" id="modalBox"></div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script>
+    const API_URL = 'https://script.google.com/macros/s/AKfycbxA6TODQZq0f8NFlkZUrmUrOtRPgZ3_V3MF71tsBPzE_nfWs_Kpdf202pJB3MvjLhTJlw/exec';
+    const EFFECTIVE_API = String(API_URL || '').includes('PASTE_APPS_SCRIPT_URL') ? '' : API_URL;
+    const HAS_GAS = typeof google !== 'undefined' && google.script && google.script.run && !EFFECTIVE_API;
+
+    const state = {
+      data: null,
+      products: [],
+      categories: [],
+      filteredList: [],
+      q: '',
+      category: '',
+      visible: 0,
+      pageSize: 18,
+      bannerIndex: 0,
+      bannerTimer: null,
+      token: localStorage.getItem('wt_token') || '',
+      user: JSON.parse(localStorage.getItem('wt_user') || 'null'),
+      adminLists: {},
+      currentAdminTab: 'config'
+    };
+
+    const FALLBACK_DATA = {
+      ok: true,
+      config: {
+        nama_warung: 'Warung Tanjakan Poni',
+        tagline: 'Sembako lengkap, harga bersahabat.',
+        deskripsi: 'Warung sembako di Kampung Pasucen, Cikalongkulon.',
+        alamat: 'Kampung Pasucen, Cikalongkulon, Cianjur, Jawa Barat',
+        whatsapp: '6281234567890',
+        email: '',
+        maps_embed_url: '',
+        instagram: '',
+        facebook: '',
+        tiktok: '',
+        jam_buka: 'Setiap hari 06.00 - 21.00',
+        banner_interval_detik: 5,
+        poin_persen: 0.2,
+        poin_max: 20
+      },
+      banners: [],
+      categories: [],
+      products: [],
+      gallery: []
+    };
+
+    const CONFIG_FIELDS = [
+      { key: 'nama_warung', label: 'Nama Warung' },
+      { key: 'tagline', label: 'Tagline' },
+      { key: 'deskripsi', label: 'Deskripsi', type: 'textarea' },
+      { key: 'alamat', label: 'Alamat' },
+      { key: 'jam_buka', label: 'Jam Buka' },
+      { key: 'whatsapp', label: 'Nomor WhatsApp (format 628...)' },
+      { key: 'email', label: 'Email Publik' },
+      { key: 'email_notifikasi', label: 'Email Notifikasi Pesan (milik admin)', type: 'email' },
+      { key: 'maps_embed_url', label: 'Embed Google Maps URL' },
+      { key: 'instagram', label: 'Instagram URL' },
+      { key: 'facebook', label: 'Facebook URL' },
+      { key: 'tiktok', label: 'TikTok URL' },
+      { key: 'banner_interval_detik', label: 'Interval Banner (detik)', type: 'number' },
+      { key: 'poin_persen', label: 'Poin Persen (%)', type: 'number' },
+      { key: 'poin_max', label: 'Poin Maksimal per Transaksi (0 = tanpa batas)', type: 'number' },
+      { key: 'drive_folder_id', label: 'Drive Folder ID (otomatis jika kosong)' }
+    ];
+
+    const ADMIN_SCHEMA = {
+      banners: {
+        label: 'Banner',
+        listFields: ['image_url', 'link', 'sort', 'active'],
+        formFields: [
+          { key: 'image_url', label: 'Gambar Banner', type: 'image' },
+          { key: 'link', label: 'Link Banner (opsional)' },
+          { key: 'sort', label: 'Urutan', type: 'number' },
+          { key: 'active', label: 'Aktif', type: 'checkbox', default: true }
+        ]
+      },
+      categories: {
+        label: 'Kategori',
+        listFields: ['name', 'icon', 'sort', 'active'],
+        formFields: [
+          { key: 'name', label: 'Nama Kategori' },
+          { key: 'icon', label: 'Icon / Emoji' },
+          { key: 'sort', label: 'Urutan', type: 'number' },
+          { key: 'active', label: 'Aktif', type: 'checkbox', default: true }
+        ]
+      },
+      products: {
+        label: 'Produk',
+        listFields: ['name', 'category', 'price', 'unit', 'image_url', 'recommended', 'active', 'price_updated'],
+        formFields: [
+          { key: 'name', label: 'Nama Produk' },
+          { key: 'category_id', label: 'Kategori', type: 'select', optionsFrom: 'categories' },
+          { key: 'price', label: 'Harga', type: 'number' },
+          { key: 'unit', label: 'Satuan (pcs/kg/liter)' },
+          { key: 'image_url', label: 'Gambar Produk', type: 'image' },
+          { key: 'keywords', label: 'Kata Kunci Pencarian (pisahkan spasi)', type: 'textarea' },
+          { key: 'recommended', label: 'Rekomendasi', type: 'checkbox' },
+          { key: 'active', label: 'Aktif', type: 'checkbox', default: true }
+        ]
+      },
+      gallery: {
+        label: 'Galeri',
+        listFields: ['image_url', 'caption', 'sort', 'active'],
+        formFields: [
+          { key: 'image_url', label: 'Gambar', type: 'image' },
+          { key: 'caption', label: 'Caption' },
+          { key: 'sort', label: 'Urutan', type: 'number' },
+          { key: 'active', label: 'Aktif', type: 'checkbox', default: true }
+        ]
+      },
+      users: {
+        label: 'Pengguna',
+        listFields: ['name', 'role', 'phone', 'email', 'points', 'active'],
+        formFields: [
+          { key: 'name', label: 'Nama' },
+          { key: 'role', label: 'Role', type: 'select', options: ['admin', 'cashier', 'member'] },
+          { key: 'phone', label: 'No HP / Nomor Member' },
+          { key: 'email', label: 'Email' },
+          { key: 'password', label: 'Password (kosongkan jika tidak diganti)', type: 'password' },
+          { key: 'active', label: 'Aktif', type: 'checkbox', default: true }
+        ]
+      },
+      messages: {
+        label: 'Pesan',
+        listFields: ['name', 'contact', 'message', 'status', 'created_at'],
+        formFields: [
+          { key: 'status', label: 'Status', type: 'select', options: ['baru', 'proses', 'selesai'] }
+        ],
+        noCreate: true
+      },
+      transactions: {
+        label: 'Transaksi',
+        listFields: ['created_at', 'member_phone', 'total', 'points', 'cashier_name', 'note'],
+        readOnly: true
+      }
+    };
+
+    async function api(action, data = {}) {
+      if (HAS_GAS) {
+        return await new Promise((resolve, reject) => {
+          google.script.run
+            .withSuccessHandler(resolve)
+            .withFailureHandler(reject)
+            .clientApi(action, data);
+        });
+      }
+
+      if (!EFFECTIVE_API) {
+        throw new Error('API_URL belum diisi. Tempel URL Apps Script di index.html.');
+      }
+
+      const res = await fetch(EFFECTIVE_API, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify(Object.assign({ action }, data))
+      });
+
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return await res.json();
+    }
+
+    function esc(s) {
+      return String(s === null || s === undefined ? '' : s)
+        .replace(/[&<>"']/g, c => ({
+          '&': '&amp;',
+          '<': '&lt;',
+          '>': '&gt;',
+          '"': '&quot;',
+          "'": '&#39;'
+        }[c]));
+    }
+
+    function toast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      setTimeout(() => el.classList.remove('show'), 3200);
+    }
+
+    function formatRp(n) {
+      return new Intl.NumberFormat('id-ID', {
+        style: 'currency',
+        currency: 'IDR',
+        minimumFractionDigits: 0
+      }).format(Number(n || 0));
+    }
+
+    function formatDate(d) {
+      if (!d) return '-';
+      try {
+        return new Date(d).toLocaleDateString('id-ID', {
+          day: '2-digit',
+          month: 'short',
+          year: 'numeric'
+        });
+      } catch (e) {
+        return String(d);
+      }
+    }
+
+    function normalizeImageUrl(url) {
+      const u = String(url || '').trim();
+      if (!u) return '';
+
+      const driveMatch = u.match(/drive\.google\.com\/file\/d\/([^/]+)/);
+      if (driveMatch && driveMatch[1]) {
+        return 'https://lh3.googleusercontent.com/d/' + driveMatch[1];
+      }
+
+      const ucMatch = u.match(/[?&]id=([^&]+)/);
+      if (ucMatch && ucMatch[1] && u.includes('drive.google.com')) {
+        return 'https://lh3.googleusercontent.com/d/' + ucMatch[1];
+      }
+
+      return u;
+    }
+
+    function waNumber() {
+      let raw = String((state.data && state.data.config.whatsapp) || '').replace(/\D/g, '');
+      if (raw.startsWith('0')) raw = '62' + raw.slice(1);
+      return raw;
+    }
+
+    function waLink(text) {
+      const num = waNumber();
+      if (!num) return '';
+      return 'https://wa.me/' + num + '?text=' + encodeURIComponent(text);
+    }
+
+    function cfg() {
+      return (state.data && state.data.config) || FALLBACK_DATA.config;
+    }
+
+    function init() {
+      bindEvents();
+      loadPublic();
+    }
+
+    function bindEvents() {
+      const searchInput = document.getElementById('searchInput');
+      const suggestions = document.getElementById('suggestions');
+
+      document.getElementById('searchBtn').addEventListener('click', () => {
+        doSearch(searchInput.value);
+      });
+
+      searchInput.addEventListener('keydown', e => {
+        if (e.key === 'Enter') {
+          doSearch(searchInput.value);
+          hideSuggestions();
+        }
+      });
+
+      searchInput.addEventListener('input', () => {
+        renderSuggestions(searchInput.value);
+      });
+
+      searchInput.addEventListener('focus', () => {
+        renderSuggestions(searchInput.value);
+      });
+
+      document.addEventListener('click', e => {
+        if (!e.target.closest('.search-wrap')) hideSuggestions();
+      });
+
+      suggestions.addEventListener('mousedown', e => {
+        const item = e.target.closest('.suggestion-item');
+        if (!item) return;
+        selectSuggestion({
+          type: item.dataset.type,
+          label: item.dataset.label
+        });
+      });
+
+      window.addEventListener('scroll', infiniteScroll);
+    }
+
+    async function loadPublic() {
+      try {
+        const res = await api('public');
+        if (!res.ok) throw new Error(res.error || 'Gagal memuat data.');
+        state.data = res;
+      } catch (err) {
+        console.error(err);
+        state.data = FALLBACK_DATA;
+        toast('Backend belum terhubung: ' + err.message);
+      }
+
+      state.categories = state.data.categories || [];
+      state.products = (state.data.products || []).map(p => {
+        p.image_url = normalizeImageUrl(p.image_url);
+        return p;
+      });
+
+      applyConfigToPage();
+      renderBanners();
+      renderCategories();
+      renderInfoCards();
+      renderGallery();
+      renderLocation();
+      renderContactLinks();
+      renderMemberBenefits();
+      renderProducts(true);
+
+      if (state.token) {
+        await validateToken();
+      }
+
+      updateAuthUI();
+    }
+
+    function applyConfigToPage() {
+      const c = cfg();
+      document.title = c.nama_warung + ' | Sembako Cikalongkulon - Pasucen';
+      document.getElementById('brandName').textContent = c.nama_warung;
+      document.getElementById('heroTitle').textContent = c.nama_warung;
+      document.getElementById('heroTagline').textContent = c.tagline;
+      document.getElementById('footerBrand').textContent = c.nama_warung;
+      document.getElementById('footerAddress').textContent = 'Alamat: ' + c.alamat;
+      document.getElementById('footerHours').textContent = 'Jam buka: ' + c.jam_buka;
+
+      const socials = [];
+      if (c.instagram) socials.push('Instagram');
+      if (c.facebook) socials.push('Facebook');
+      if (c.tiktok) socials.push('TikTok');
+      document.getElementById('footerSocial').textContent = 'Sosial: ' + (socials.length ? socials.join(', ') : '-');
+    }
+
+    function renderBanners() {
+      const box = document.getElementById('bannerBox');
+      const banners = state.data.banners || [];
+      box.innerHTML = '';
+
+      if (!banners.length) {
+        const c = cfg();
+        box.innerHTML = `
+          <div class="banner-slide active" style="background: linear-gradient(135deg, #fff7db, #ffe79b);"></div>
+          <div class="banner-overlay"></div>
+          <div class="banner-content container">
+            <h1>${esc(c.nama_warung)}</h1>
+            <p>${esc(c.deskripsi || c.tagline)}</p>
+          </div>
+        `;
+        return;
+      }
+
+      banners.forEach((b, i) => {
+        const slide = document.createElement('div');
+        slide.className = 'banner-slide' + (i === 0 ? ' active' : '');
+        slide.style.backgroundImage = `url('${esc(normalizeImageUrl(b.image_url))}')`;
+        box.appendChild(slide);
+      });
+
+      const overlay = document.createElement('div');
+      overlay.className = 'banner-overlay';
+      box.appendChild(overlay);
+
+      const content = document.createElement('div');
+      content.className = 'banner-content container';
+      const c = cfg();
+      content.innerHTML = `
+        <h1>${esc(c.nama_warung)}</h1>
+        <p>${esc(c.tagline)}</p>
+        <div class="search-wrap">
+          <input id="bannerSearchInput" type="text" placeholder="Cari produk... contoh: bumbu racik" />
+          <button class="btn btn-yellow" onclick="doSearch(document.getElementById('bannerSearchInput').value)">Cari Harga</button>
+        </div>
+      `;
+      box.appendChild(content);
+
+      startBannerTimer(Number(c.banner_interval_detik || 5) * 1000);
+    }
+
+    function startBannerTimer(ms) {
+      if (state.bannerTimer) clearInterval(state.bannerTimer);
+      const slides = document.querySelectorAll('.banner-slide');
+      if (slides.length <= 1) return;
+
+      state.bannerIndex = 0;
+      state.bannerTimer = setInterval(() => {
+        slides[state.bannerIndex].classList.remove('active');
+        state.bannerIndex = (state.bannerIndex + 1) % slides.length;
+        slides[state.bannerIndex].classList.add('active');
+      }, ms || 5000);
+    }
+
+    function renderInfoCards() {
+      const c = cfg();
+      const el = document.getElementById('infoCards');
+      el.innerHTML = `
+        <div class="card"><h3>🕒 Jam Buka</h3><p>${esc(c.jam_buka || '-')}</p></div>
+        <div class="card"><h3>📍 Alamat</h3><p>${esc(c.alamat || '-')}</p></div>
+        <div class="card"><h3>💬 WhatsApp</h3><p>${esc(c.whatsapp || '-')}</p></div>
+        <div class="card"><h3>🎁 Member</h3><p>Belanja dapat poin saldo. Poin ${Number(c.poin_persen || 0).toLocaleString('id-ID')}% dari belanja${Number(c.poin_max || 0) > 0 ? ', maksimal ' + formatRp(c.poin_max) + ' per transaksi' : ''}.</p></div>
+      `;
+    }
+
+    function renderCategories() {
+      const chips = document.getElementById('categoryChips');
+      const cards = document.getElementById('categoryCards');
+
+      chips.innerHTML = `
+        <button class="chip ${!state.category ? 'active' : ''}" onclick="setCategory('')">Semua</button>
+      `;
+
+      cards.innerHTML = '';
+
+      state.categories.forEach(cat => {
+        chips.insertAdjacentHTML('beforeend', `
+          <button class="chip ${state.category === cat.id ? 'active' : ''}" onclick="setCategory('${cat.id}')">${esc(cat.icon || '📦')} ${esc(cat.name)}</button>
+        `);
+
+        cards.insertAdjacentHTML('beforeend', `
+          <div class="card" style="cursor:pointer;" onclick="setCategory('${cat.id}')">
+            <h3>${esc(cat.icon || '📦')} ${esc(cat.name)}</h3>
+            <p>Lihat produk kategori ${esc(cat.name)}.</p>
+          </div>
+        `);
+      });
+    }
+
+    function setCategory(id) {
+      state.category = id;
+      state.q = '';
+      document.getElementById('searchInput').value = '';
+      renderCategories();
+      renderProducts(true);
+      document.getElementById('katalog').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function normalizeText(s) {
+      return String(s || '')
+        .toLowerCase()
+        .replace(/[^a-z0-9\s]/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    function tokenize(s) {
+      return normalizeText(s).split(' ').filter(Boolean);
+    }
+
+    function levenshtein(a, b) {
+      const dp = Array.from({ length: a.length + 1 }, () => Array(b.length + 1).fill(0));
+      for (let i = 0; i <= a.length; i++) dp[i][0] = i;
+      for (let j = 0; j <= b.length; j++) dp[0][j] = j;
+
+      for (let i = 1; i <= a.length; i++) {
+        for (let j = 1; j <= b.length; j++) {
+          const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+          dp[i][j] = Math.min(
+            dp[i - 1][j] + 1,
+            dp[i][j - 1] + 1,
+            dp[i - 1][j - 1] + cost
+          );
+        }
+      }
+
+      return dp[a.length][b.length];
+    }
+
+    function wordSimilarity(q, w) {
+      if (!q || !w) return 0;
+      if (q === w) return 1;
+      if (w.includes(q) || q.includes(w)) return 0.82;
+
+      const d = levenshtein(q, w);
+      const maxLen = Math.max(q.length, w.length);
+
+      if (maxLen <= 3) return d <= 1 ? 0.72 : 0;
+      if (d <= 2) return 0.66;
+      if (d / maxLen <= 0.34) return 0.52;
+      return 0;
+    }
+
+    function scoreProduct(p, q) {
+      const nq = normalizeText(q);
+      if (!nq) return p.recommended ? 2 : 0;
+
+      const name = normalizeText(p.name);
+      const nameTokens = tokenize(p.name);
+      const keywords = normalizeText([p.keywords, p.category, p.unit].join(' '));
+      const keywordTokens = tokenize(keywords);
+      const qTokens = tokenize(nq);
+
+      let score = 0;
+
+      if (name === nq) score += 100;
+      if (name.startsWith(nq)) score += 68;
+      if (name.includes(nq)) score += 54;
+
+      qTokens.forEach(qt => {
+        if (nameTokens.includes(qt)) {
+          score += 22;
+        } else {
+          const bestName = nameTokens.reduce((best, w) => Math.max(best, wordSimilarity(qt, w)), 0);
+          score += bestName * 20;
+        }
+
+        if (keywordTokens.includes(qt)) {
+          score += 14;
+        } else {
+          const bestKw = keywordTokens.reduce((best, w) => Math.max(best, wordSimilarity(qt, w)), 0);
+          score += bestKw * 10;
+        }
+      });
+
+      if (p.recommended) score += 6;
+      return Math.round(score);
+    }
+
+    function getFilteredProducts() {
+      let list = [...state.products];
+
+      if (state.category) {
+        list = list.filter(p => String(p.category_id) === String(state.category));
+      }
+
+      if (state.q) {
+        list = list
+          .map(p => ({ p, score: scoreProduct(p, state.q) }))
+          .sort((a, b) => b.score - a.score)
+          .map(x => x.p);
+      } else {
+        list.sort((a, b) => {
+          const rec = (b.recommended ? 1 : 0) - (a.recommended ? 1 : 0);
+          if (rec !== 0) return rec;
+          return String(a.name).localeCompare(String(b.name));
+        });
+      }
+
+      return list;
+    }
+
+    function renderSuggestions(q) {
+      const box = document.getElementById('suggestions');
+      const nq = normalizeText(q);
+
+      if (!nq) {
+        hideSuggestions();
+        return;
+      }
+
+      const catSuggestions = state.categories
+        .filter(c => normalizeText(c.name).includes(nq))
+        .slice(0, 3)
+        .map(c => ({
+          type: 'kategori',
+          label: c.name,
+          sub: 'Kategori',
+          score: 90
+        }));
+
+      const productSuggestions = state.products
+        .map(p => ({
+          type: 'produk',
+          label: p.name,
+          sub: p.category + ' • ' + formatRp(p.price),
+          score: scoreProduct(p, q)
+        }))
+        .filter(x => x.score > 16)
+        .sort((a, b) => b.score - a.score)
+        .slice(0, 7);
+
+      const all = [...catSuggestions, ...productSuggestions].slice(0, 8);
+
+      if (!all.length) {
+        hideSuggestions();
+        return;
+      }
+
+      box.innerHTML = all.map(s => `
+        <div class="suggestion-item" data-type="${esc(s.type)}" data-label="${esc(s.label)}">
+          <div>${esc(s.label)}</div>
+          <small>${esc(s.sub)}</small>
+        </div>
+      `).join('');
+
+      box.classList.remove('hidden');
+    }
+
+    function hideSuggestions() {
+      document.getElementById('suggestions').classList.add('hidden');
+    }
+
+    function selectSuggestion(s) {
+      if (s.type === 'kategori') {
+        const cat = state.categories.find(c => normalizeText(c.name) === normalizeText(s.label));
+        if (cat) {
+          setCategory(cat.id);
+          return;
+        }
+      }
+
+      doSearch(s.label);
+      hideSuggestions();
+    }
+
+    function doSearch(q) {
+      state.q = String(q || '').trim();
+      state.category = '';
+      document.getElementById('searchInput').value = state.q;
+      renderCategories();
+      renderProducts(true);
+      document.getElementById('katalog').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function renderProducts(reset) {
+      const grid = document.getElementById('productGrid');
+      const info = document.getElementById('searchInfo');
+      const more = document.getElementById('productMore');
+
+      if (reset) {
+        grid.innerHTML = '';
+        state.visible = 0;
+        more.textContent = '';
+      }
+
+      state.filteredList = getFilteredProducts();
+
+      if (!state.filteredList.length) {
+        info.textContent = 'Belum ada produk aktif. Tambahkan produk dari panel admin.';
+        return;
+      }
+
+      if (state.q) {
+        const topScore = scoreProduct(state.filteredList[0], state.q);
+        if (topScore >= 35) {
+          info.innerHTML = `Hasil pencarian untuk: <b>${esc(state.q)}</b>`;
+        } else {
+          info.innerHTML = `Tidak menemukan hasil yang benar-benar persis untuk: <b>${esc(state.q)}</b>. Menampilkan saran terdekat dan produk rekomendasi.`;
+        }
+      } else if (state.category) {
+        const cat = state.categories.find(c => c.id === state.category);
+        info.innerHTML = `Menampilkan kategori: <b>${esc(cat ? cat.name : '')}</b>`;
+      } else {
+        info.textContent = 'Menampilkan produk rekomendasi dan semua katalog.';
+      }
+
+      appendProducts();
+    }
+
+    function appendProducts() {
+      const grid = document.getElementById('productGrid');
+      const more = document.getElementById('productMore');
+      const list = state.filteredList;
+
+      const end = Math.min(state.visible + state.pageSize, list.length);
+
+      for (let i = state.visible; i < end; i++) {
+        grid.appendChild(productCard(list[i]));
+      }
+
+      state.visible = end;
+
+      if (state.visible >= list.length) {
+        more.textContent = list.length ? 'Semua produk sudah ditampilkan.' : '';
+      } else {
+        more.textContent = 'Scroll untuk melihat produk lainnya...';
+      }
+    }
+
+    function infiniteScroll() {
+      if (!document.getElementById('dashboardOverlay').classList.contains('hidden')) return;
+
+      const grid = document.getElementById('productGrid');
+      if (!grid) return;
+
+      const rect = grid.getBoundingClientRect();
+      if (rect.bottom < window.innerHeight + 500 && state.visible < state.filteredList.length) {
+        appendProducts();
+      }
+    }
+
+    function productCard(p) {
+      const div = document.createElement('div');
+      div.className = 'product-card';
+
+      const img = p.image_url
+        ? `<img src="${esc(p.image_url)}" alt="${esc(p.name)}" loading="lazy">`
+        : `<div class="ph">📦</div>`;
+
+      const wa = waLink(`Halo admin ${cfg().nama_warung}, saya mau tanya: ${p.name} (${formatRp(p.price)})`);
+
+      div.innerHTML = `
+        <div class="product-media">${img}</div>
+        <div class="product-body">
+          <h4>${esc(p.name)}</h4>
+          <div class="price">${formatRp(p.price)} <span class="muted">/ ${esc(p.unit || 'item')}</span></div>
+          <div class="muted">${esc(p.category || '')} • Update: ${formatDate(p.price_updated)}</div>
+          <div class="product-actions">
+            ${wa ? `<a class="btn btn-yellow btn-small" target="_blank" href="${wa}">Tanya WA</a>` : ''}
+          </div>
+        </div>
+      `;
+
+      return div;
+    }
+
+    function renderGallery() {
+      const grid = document.getElementById('galleryGrid');
+      const gallery = state.data.gallery || [];
+
+      if (!gallery.length) {
+        grid.innerHTML = '<p class="muted">Belum ada galeri. Tambahkan dari admin panel.</p>';
+        return;
+      }
+
+      grid.innerHTML = gallery.map(g => `
+        <div class="gallery-item">
+          <img src="${esc(normalizeImageUrl(g.image_url))}" alt="${esc(g.caption || 'Galeri warung')}" loading="lazy">
+        </div>
+      `).join('');
+    }
+
+    function renderLocation() {
+      const c = cfg();
+      const mapBox = document.getElementById('mapBox');
+
+      document.getElementById('locationName').textContent = c.nama_warung;
+      document.getElementById('locationAddress').textContent = c.alamat;
+      document.getElementById('locationHours').textContent = 'Jam buka: ' + (c.jam_buka || '-');
+
+      if (c.maps_embed_url) {
+        mapBox.innerHTML = `<iframe src="${esc(c.maps_embed_url)}" loading="lazy" allowfullscreen></iframe>`;
+      } else {
+        mapBox.innerHTML = `
+          <div style="display:grid; place-items:center; height:100%; min-height:340px; padding:20px; text-align:center;">
+            <div>
+              <div style="font-size:42px;">📍</div>
+              <p>Embed Google Maps belum diatur.<br>Admin dapat mengisi <b>maps_embed_url</b> di panel admin.</p>
+            </div>
+          </div>
+        `;
+      }
+
+      const query = encodeURIComponent(c.nama_warung + ' ' + c.alamat);
+      document.getElementById('mapsLink').href = 'https://www.google.com/maps/search/?api=1&query=' + query;
+      document.getElementById('waLocation').href = waLink('Halo admin, saya mau tanya lokasi ' + c.nama_warung + '.');
+    }
+
+    function renderContactLinks() {
+      const c = cfg();
+      const box = document.getElementById('contactLinks');
+
+      const links = [];
+
+      if (c.whatsapp) {
+        links.push(`<a class="btn btn-yellow" target="_blank" href="${waLink('Halo admin, saya mau tanya produk dan harga.')}">WhatsApp Admin</a>`);
+      }
+
+      if (c.instagram) {
+        links.push(`<a class="btn btn-light" target="_blank" href="${esc(c.instagram)}">Instagram</a>`);
+      }
+
+      if (c.facebook) {
+        links.push(`<a class="btn btn-light" target="_blank" href="${esc(c.facebook)}">Facebook</a>`);
+      }
+
+      if (c.tiktok) {
+        links.push(`<a class="btn btn-light" target="_blank" href="${esc(c.tiktok)}">TikTok</a>`);
+      }
+
+      if (c.email) {
+        links.push(`<a class="btn btn-light" href="mailto:${esc(c.email)}">Email: ${esc(c.email)}</a>`);
+      }
+
+      box.innerHTML = links.length ? links.join('') : '<p class="muted">Kontak belum diisi.</p>';
+    }
+
+    function renderMemberBenefits() {
+      const c = cfg();
+      const el = document.getElementById('memberBenefits');
+
+      el.innerHTML = `
+        <ul>
+          <li>Belanja dengan nomor member akan mendapat poin saldo.</li>
+          <li>Poin dihitung ${Number(c.poin_persen || 0).toLocaleString('id-ID')}% dari total belanja.</li>
+          ${Number(c.poin_max || 0) > 0 ? `<li>Poin maksimal per transaksi: <b>${formatRp(c.poin_max)}</b>.</li>` : ''}
+          <li>Poin bisa dipakai sebagai saldo potongan belanja di warung ini.</li>
+          <li>Member wajib mengunduh recap tahunan sebelum riwayat lama dihapus.</li>
+          <li>Poin memiliki masa berlaku hingga 5 tahun.</li>
+        </ul>
+      `;
+    }
+
+    async function submitContact() {
+      const name = document.getElementById('contactName').value.trim();
+      const contact = document.getElementById('contactContact').value.trim();
+      const message = document.getElementById('contactMessage').value.trim();
+
+      if (!name || !message) {
+        toast('Nama dan pesan wajib diisi.');
+        return;
+      }
+
+      try {
+        const res = await api('contact', { name, contact, message });
+        if (!res.ok) throw new Error(res.error);
+        toast('Pesan berhasil dikirim ke admin.');
+        document.getElementById('contactName').value = '';
+        document.getElementById('contactContact').value = '';
+        document.getElementById('contactMessage').value = '';
+      } catch (err) {
+        toast('Gagal kirim pesan: ' + err.message);
+      }
+    }
+
+    async function submitRegister() {
+      const name = document.getElementById('regName').value.trim();
+      const phone = document.getElementById('regPhone').value.trim();
+      const password = document.getElementById('regPassword').value;
+      const password2 = document.getElementById('regPassword2').value;
+
+      if (!name || !phone || !password) {
+        toast('Nama, nomor WA, dan password wajib diisi.');
+        return;
+      }
+
+      if (password !== password2) {
+        toast('Konfirmasi password tidak sama.');
+        return;
+      }
+
+      try {
+        const res = await api('registerMember', { name, phone, password });
+        if (!res.ok) throw new Error(res.error);
+        saveSession(res);
+        toast('Pendaftaran member berhasil.');
+        openDashboard();
+      } catch (err) {
+        toast('Gagal daftar member: ' + err.message);
+      }
+    }
+
+    function openLogin() {
+      document.getElementById('loginModal').classList.remove('hidden');
+    }
+
+    function closeLogin() {
+      document.getElementById('loginModal').classList.add('hidden');
+    }
+
+    async function submitLogin() {
+      const identifier = document.getElementById('loginIdentifier').value.trim();
+      const password = document.getElementById('loginPassword').value;
+
+      if (!identifier || !password) {
+        toast('Username/no HP dan password wajib diisi.');
+        return;
+      }
+
+      try {
+        const res = await api('login', { identifier, password });
+        if (!res.ok) throw new Error(res.error);
+        saveSession(res);
+        closeLogin();
+        toast('Login berhasil.');
+        openDashboard();
+      } catch (err) {
+        toast('Login gagal: ' + err.message);
+      }
+    }
+
+    function saveSession(res) {
+      state.token = res.token;
+      state.user = res.user;
+      localStorage.setItem('wt_token', state.token);
+      localStorage.setItem('wt_user', JSON.stringify(state.user));
+      updateAuthUI();
+    }
+
+    function logout() {
+      state.token = '';
+      state.user = null;
+      localStorage.removeItem('wt_token');
+      localStorage.removeItem('wt_user');
+      updateAuthUI();
+      closeDashboard();
+      toast('Anda sudah keluar.');
+    }
+
+    async function validateToken() {
+      try {
+        const res = await api('me', { token: state.token });
+        if (!res.ok) throw new Error(res.error);
+        state.user = res.user;
+        localStorage.setItem('wt_user', JSON.stringify(state.user));
+      } catch (err) {
+        state.token = '';
+        state.user = null;
+        localStorage.removeItem('wt_token');
+        localStorage.removeItem('wt_user');
+      }
+    }
+
+    function updateAuthUI() {
+      const btn = document.getElementById('authBtn');
+
+      if (state.user) {
+        btn.textContent = 'Dashboard';
+      } else {
+        btn.textContent = 'Masuk';
+      }
+
+      const registerCard = document.getElementById('registerCard');
+      if (state.user && state.user.role === 'member') {
+        registerCard.innerHTML = `
+          <h3>Anda sudah login sebagai member</h3>
+          <p>Nama: <b>${esc(state.user.name)}</b><br>Nomor member: <b>${esc(state.user.phone)}</b></p>
+          <button class="btn btn-yellow" onclick="openDashboard()">Buka Dashboard Member</button>
+        `;
+      }
+    }
+
+    function onAuthClick() {
+      if (state.user) openDashboard();
+      else openLogin();
+    }
+
+    function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+
+    function openDashboard() {
+      if (!state.user) {
+        openLogin();
+        return;
+      }
+
+      document.getElementById('dashboardOverlay').classList.remove('hidden');
+      renderDashboard();
+    }
+
+    function closeDashboard() {
+      document.getElementById('dashboardOverlay').classList.add('hidden');
+    }
+
+    function renderDashboard() {
+      const tabs = document.getElementById('dashTabs');
+      const userInfo = document.getElementById('dashUserInfo');
+      const body = document.getElementById('dashBody');
+
+      userInfo.innerHTML = `${esc(state.user.name)} • ${esc(state.user.role)} • ${esc(state.user.phone || state.user.email || '')}
+        <button class="btn btn-light btn-small" style="margin-left:8px;" onclick="logout()">Keluar</button>`;
+
+      tabs.innerHTML = '';
+
+      const available = [];
+
+      if (state.user.role === 'member') available.push('member');
+      if (state.user.role === 'cashier' || state.user.role === 'admin') available.push('cashier');
+      if (state.user.role === 'admin') available.push('admin');
+
+      available.forEach((tab, i) => {
+        const btn = document.createElement('button');
+        btn.className = 'tab' + (i === 0 ? ' active' : '');
+        btn.textContent = tab === 'member' ? 'Member' : tab === 'cashier' ? 'Kasir' : 'Admin';
+        btn.onclick = () => switchDash(tab, btn);
+        tabs.appendChild(btn);
+      });
+
+      if (available.length) {
+        switchDash(available[0], tabs.querySelector('.tab'));
+      } else {
+        body.innerHTML = '<p>Role tidak dikenal.</p>';
+      }
+    }
+
+    function switchDash(tab, btn) {
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+
+      const body = document.getElementById('dashBody');
+      body.innerHTML = '<p>Memuat...</p>';
+
+      if (tab === 'member') renderMemberPane(body);
+      if (tab === 'cashier') renderCashierPane(body);
+      if (tab === 'admin') renderAdminPane(body);
+    }
+
+    async function renderMemberPane(body) {
+      try {
+        const res = await api('member', { token: state.token });
+        if (!res.ok) throw new Error(res.error);
+
+        let html = `
+          <div class="stat-grid">
+            <div class="stat-card"><div class="muted">Saldo Poin</div><h2>${formatRp(res.points)}</h2></div>
+            <div class="stat-card"><div class="muted">Nomor Member</div><h3>${esc(res.user.phone)}</h3></div>
+            <div class="stat-card"><div class="muted">Total Transaksi 360 Hari</div><h3>${res.transactions.length}</h3></div>
+          </div>
+        `;
+
+        if (res.expiring_soon > 0) {
+          html += `<div class="alert">⚠️ Ada poin ${formatRp(res.expiring_soon)} yang akan berakhir dalam 90 hari. Segera belanjakan.</div>`;
+        }
+
+        if (res.recap) {
+          html += `
+            <div class="alert">
+              <b>Recap belanja tahun ${res.recap.year} tersedia.</b><br>
+              Total: ${formatRp(res.recap.total)} • Poin: ${formatRp(res.recap.points)} • ${res.recap.count} transaksi.<br><br>
+              Silakan unduh recap, lalu konfirmasi. Setelah konfirmasi, riwayat tahun ${res.recap.year} akan dihapus permanen, tetapi poin tetap aman.
+              <div style="display:flex; gap:8px; margin-top:10px; flex-wrap:wrap;">
+                <button class="btn btn-yellow" onclick="downloadRecap()">Unduh Recap CSV</button>
+                <button class="btn btn-dark" onclick="confirmRecap()">Konfirmasi Sudah Unduh & Hapus Riwayat</button>
+              </div>
+            </div>
+          `;
+        }
+
+        html += `
+          <h3>Riwayat Belanja Terakhir</h3>
+          ${txTable(res.transactions)}
+        `;
+
+        body.innerHTML = html;
+      } catch (err) {
+        body.innerHTML = `<p>Gagal memuat data member: ${esc(err.message)}</p>`;
+      }
+    }
+
+    async function downloadRecap() {
+      try {
+        const res = await api('memberRecap', { token: state.token });
+        if (!res.ok) throw new Error(res.error);
+
+        const blob = new Blob([res.csv], { type: 'text/csv;charset=utf-8;' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = res.filename || 'recap.csv';
+        a.click();
+        URL.revokeObjectURL(a.href);
+
+        toast('Recap berhasil diunduh.');
+      } catch (err) {
+        toast('Gagal unduh recap: ' + err.message);
+      }
+    }
+
+    async function confirmRecap() {
+      const ok = confirm('Yakin sudah mengunduh recap? Riwayat lama akan dihapus permanen dari database. Poin tetap aman.');
+      if (!ok) return;
+
+      try {
+        const res = await api('confirmRecap', { token: state.token });
+        if (!res.ok) throw new Error(res.error);
+        toast(res.message || 'Recap dikonfirmasi.');
+        renderMemberPane(document.getElementById('dashBody'));
+      } catch (err) {
+        toast('Gagal konfirmasi recap: ' + err.message);
+      }
+    }
+
+    function txTable(rows) {
+      if (!rows.length) return '<p class="muted">Belum ada transaksi.</p>';
+
+      return `
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Tanggal</th>
+                <th>Total</th>
+                <th>Poin</th>
+                <th>Catatan</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${rows.map(t => `
+                <tr>
+                  <td>${formatDate(t.created_at)}</td>
+                  <td>${formatRp(t.total)}</td>
+                  <td>${formatRp(t.points)}</td>
+                  <td>${esc(t.note || '-')}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    function estimatePoints(total) {
+      const c = cfg();
+      const percent = Number(c.poin_persen || 0);
+      const max = Number(c.poin_max || 0);
+      let points = Math.floor(Number(total || 0) * percent / 100);
+      if (max > 0) points = Math.min(points, max);
+      return Math.max(points, 0);
+    }
+
+    function renderCashierPane(body) {
+      body.innerHTML = `
+        <div class="split">
+          <div class="card">
+            <h3>Cari Harga Produk</h3>
+            <input id="cashierSearch" placeholder="Ketik nama produk / kata kunci..." oninput="renderCashierProductList(this.value)">
+            <div id="cashierProductList" class="cashier-product-list"></div>
+          </div>
+
+          <div class="card">
+            <h3>Belanja Member</h3>
+            <div class="form-grid">
+              <input id="txMemberPhone" placeholder="Nomor member / no WA member">
+              <input id="txTotal" type="number" min="0" placeholder="Total belanja hari ini (rupiah)" oninput="updatePointEstimate()">
+              <input id="txNote" placeholder="Catatan (opsional)">
+              <div class="muted" id="txEstimate">Estimasi poin: Rp0</div>
+              <button class="btn btn-yellow" onclick="submitMemberTransaction()">Simpan Transaksi Member</button>
+              <div id="txResult" class="muted"></div>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:20px;">Transaksi Terbaru</h3>
+        <div id="cashierRecent"></div>
+      `;
+
+      renderCashierProductList('');
+      loadCashierRecent();
+    }
+
+    function renderCashierProductList(q) {
+      const box = document.getElementById('cashierProductList');
+      if (!box) return;
+
+      let list = state.products;
+
+      if (q) {
+        list = list
+          .map(p => ({ p, score: scoreProduct(p, q) }))
+          .sort((a, b) => b.score - a.score)
+          .map(x => x.p)
+          .slice(0, 25);
+      } else {
+        list = list.slice(0, 25);
+      }
+
+      if (!list.length) {
+        box.innerHTML = '<p class="muted">Tidak ada produk cocok. Coba kata lain, tetap muncul saran terdekat.</p>';
+        return;
+      }
+
+      box.innerHTML = list.map(p => `
+        <div class="cashier-product-item">
+          <div style="display:flex; gap:8px; align-items:center;">
+            ${p.image_url ? `<img class="thumb" src="${esc(p.image_url)}" alt="">` : '<span>📦</span>'}
+            <div>
+              <div><b>${esc(p.name)}</b></div>
+              <div class="muted">${esc(p.category)} • ${esc(p.unit || '')}</div>
+            </div>
+          </div>
+          <div style="text-align:right;">
+            <div class="price">${formatRp(p.price)}</div>
+            <div class="muted">${formatDate(p.price_updated)}</div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function updatePointEstimate() {
+      const total = document.getElementById('txTotal').value;
+      const estimate = document.getElementById('txEstimate');
+      if (estimate) {
+        estimate.textContent = 'Estimasi poin: ' + formatRp(estimatePoints(total));
+      }
+    }
+
+    async function submitMemberTransaction() {
+      const member_phone = document.getElementById('txMemberPhone').value.trim();
+      const total = Number(document.getElementById('txTotal').value || 0);
+      const note = document.getElementById('txNote').value.trim();
+      const result = document.getElementById('txResult');
+
+      if (!member_phone || total <= 0) {
+        toast('Nomor member dan total belanja wajib diisi.');
+        return;
+      }
+
+      try {
+        const res = await api('createTransaction', {
+          token: state.token,
+          member_phone,
+          total,
+          note
+        });
+
+        if (!res.ok) throw new Error(res.error);
+
+        result.innerHTML = `
+          <div class="alert">
+            Transaksi berhasil.<br>
+            Member: <b>${esc(res.member_name)}</b><br>
+            Total: <b>${formatRp(res.total)}</b><br>
+            Poin didapat: <b>${formatRp(res.points)}</b><br>
+            Saldo poin member sekarang: <b>${formatRp(res.balance)}</b>
+          </div>
+        `;
+
+        document.getElementById('txMemberPhone').value = '';
+        document.getElementById('txTotal').value = '';
+        document.getElementById('txNote').value = '';
+        updatePointEstimate();
+        loadCashierRecent();
+      } catch (err) {
+        result.innerHTML = `<div class="alert">Gagal: ${esc(err.message)}</div>`;
+      }
+    }
+
+    async function loadCashierRecent() {
+      const box = document.getElementById('cashierRecent');
+      if (!box) return;
+
+      try {
+        const res = await api('cashierRecent', { token: state.token });
+        if (!res.ok) throw new Error(res.error);
+
+        if (!res.rows.length) {
+          box.innerHTML = '<p class="muted">Belum ada transaksi.</p>';
+          return;
+        }
+
+        box.innerHTML = `
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Tanggal</th>
+                  <th>Member</th>
+                  <th>Total</th>
+                  <th>Poin</th>
+                  <th>Kasir</th>
+                  <th>Catatan</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${res.rows.map(t => `
+                  <tr>
+                    <td>${formatDate(t.created_at)}</td>
+                    <td>${esc(t.member_phone)}</td>
+                    <td>${formatRp(t.total)}</td>
+                    <td>${formatRp(t.points)}</td>
+                    <td>${esc(t.cashier_name)}</td>
+                    <td>${esc(t.note || '-')}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        `;
+      } catch (err) {
+        box.innerHTML = `<p>Gagal memuat transaksi: ${esc(err.message)}</p>`;
+      }
+    }
+
+    function renderAdminPane(body) {
+      const keys = ['config', ...Object.keys(ADMIN_SCHEMA)];
+
+      body.innerHTML = `
+        <div class="tabs">
+          ${keys.map(k => `
+            <button class="tab ${state.currentAdminTab === k ? 'active' : ''}" onclick="setAdminTab('${k}', this)">
+              ${k === 'config' ? 'Konfigurasi' : ADMIN_SCHEMA[k].label}
+            </button>
+          `).join('')}
+        </div>
+        <div id="adminBody"></div>
+      `;
+
+      renderAdminTab(state.currentAdminTab);
+    }
+
+    function setAdminTab(tab, btn) {
+      state.currentAdminTab = tab;
+      document.querySelectorAll('#dashBody .tab').forEach(t => t.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      renderAdminTab(tab);
+    }
+
+    async function renderAdminTab(tab) {
+      const body = document.getElementById('adminBody');
+      if (!body) return;
+
+      if (tab === 'config') {
+        await renderAdminConfig(body);
+      } else {
+        await renderAdminTable(tab, body);
+      }
+    }
+
+    async function renderAdminConfig(body) {
+      body.innerHTML = '<p>Memuat konfigurasi...</p>';
+
+      try {
+        const res = await api('adminConfig', { token: state.token });
+        if (!res.ok) throw new Error(res.error);
+
+        const cfgData = res.config || {};
+
+        body.innerHTML = `
+          <div class="card">
+            <h3>Konfigurasi Website</h3>
+            <p class="muted">Semua pengaturan utama website ada di sini, termasuk email notifikasi pesan.</p>
+            <div class="form-grid">
+              ${CONFIG_FIELDS.map(f => `
+                <div>
+                  <label class="muted">${esc(f.label)}</label>
+                  ${f.type === 'textarea'
+                    ? `<textarea id="cfg_${f.key}">${esc(cfgData[f.key] || '')}</textarea>`
+                    : `<input id="cfg_${f.key}" type="${f.type || 'text'}" value="${esc(cfgData[f.key] || '')}">`}
+                </div>
+              `).join('')}
+              <button class="btn btn-yellow" onclick="saveAdminConfig()">Simpan Konfigurasi</button>
+            </div>
+          </div>
+        `;
+      } catch (err) {
+        body.innerHTML = `<p>Gagal memuat konfigurasi: ${esc(err.message)}</p>`;
+      }
+    }
+
+    async function saveAdminConfig() {
+      const config = {};
+
+      CONFIG_FIELDS.forEach(f => {
+        const el = document.getElementById('cfg_' + f.key);
+        if (el) config[f.key] = el.value;
+      });
+
+      try {
+        const res = await api('adminSaveConfig', { token: state.token, config });
+        if (!res.ok) throw new Error(res.error);
+        toast('Konfigurasi disimpan.');
+        await loadPublic();
+      } catch (err) {
+        toast('Gagal simpan konfigurasi: ' + err.message);
+      }
+    }
+
+    async function renderAdminTable(table, body) {
+      const schema = ADMIN_SCHEMA[table];
+      body.innerHTML = '<p>Memuat data...</p>';
+
+      try {
+        const res = await api('adminList', { token: state.token, table });
+        if (!res.ok) throw new Error(res.error);
+
+        state.adminLists[table] = res.rows || [];
+        const rows = state.adminLists[table];
+
+        const fields = schema.listFields || schema.formFields.map(f => f.key);
+
+        body.innerHTML = `
+          <div class="card">
+            <div style="display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; align-items:center;">
+              <h3 style="margin:0;">${esc(schema.label)}</h3>
+              ${!schema.readOnly && !schema.noCreate ? `<button class="btn btn-yellow" onclick="openRecordForm('${table}', '')">Tambah</button>` : ''}
+            </div>
+
+            <div class="table-wrap" style="margin-top:12px;">
+              <table>
+                <thead>
+                  <tr>
+                    ${fields.map(f => `<th>${esc(f)}</th>`).join('')}
+                    ${!schema.readOnly ? '<th>Aksi</th>' : ''}
+                  </tr>
+                </thead>
+                <tbody>
+                  ${rows.map(row => `
+                    <tr>
+                      ${fields.map(f => `<td>${displayValue(table, f, row[f], row)}</td>`).join('')}
+                      ${!schema.readOnly ? `
+                        <td>
+                          <button class="btn btn-light btn-small" onclick="openRecordForm('${table}', '${row.id}')">Edit</button>
+                          <button class="btn btn-dark btn-small" onclick="deleteRecord('${table}', '${row.id}')">Hapus</button>
+                        </td>
+                      ` : ''}
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `;
+      } catch (err) {
+        body.innerHTML = `<p>Gagal memuat data: ${esc(err.message)}</p>`;
+      }
+    }
+
+    function displayValue(table, key, value, row) {
+      if (key === 'image_url') {
+        const url = normalizeImageUrl(value);
+        return url ? `<img class="thumb" src="${esc(url)}" alt="">` : '-';
+      }
+
+      if (key === 'created_at' || key === 'price_updated') {
+        return formatDate(value);
+      }
+
+      if (key === 'price' || key === 'total' || key === 'points') {
+        return formatRp(value);
+      }
+
+      if (key === 'active' || key === 'recommended') {
+        return toBoolJs(value) ? '✅' : '❌';
+      }
+
+      if (key === 'category_id') {
+        const cat = state.categories.find(c => String(c.id) === String(value));
+        return cat ? esc(cat.name) : esc(value || '-');
+      }
+
+      if (key === 'category') {
+        return esc(value || '-');
+      }
+
+      if (key === 'message') {
+        const s = String(value || '');
+        return esc(s.length > 90 ? s.slice(0, 90) + '...' : s);
+      }
+
+      return esc(value || '-');
+    }
+
+    function toBoolJs(v) {
+      if (v === true) return true;
+      if (v === false || v === null || v === undefined || v === '') return false;
+      const s = String(v).toLowerCase();
+      return !(s === 'false' || s === '0');
+    }
+
+    function openModal(html) {
+      document.getElementById('modalBox').innerHTML = html;
+      document.getElementById('modalRoot').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('modalRoot').classList.add('hidden');
+    }
+
+    function openRecordForm(table, id) {
+      const schema = ADMIN_SCHEMA[table];
+      const record = id ? state.adminLists[table].find(r => String(r.id) === String(id)) : null;
+
+      const fieldsHtml = schema.formFields.map(f => {
+        const value = record ? record[f.key] : (f.default !== undefined ? f.default : '');
+        return fieldHtml(f, value, record);
+      }).join('');
+
+      openModal(`
+        <div class="overlay-top">
+          <h3 style="margin:0;">${id ? 'Edit' : 'Tambah'} ${esc(schema.label)}</h3>
+          <button class="btn btn-light" onclick="closeModal()">Tutup</button>
+        </div>
+        <div class="form-grid">
+          ${fieldsHtml}
+          <button class="btn btn-yellow" onclick="saveAdminForm('${table}', '${id || ''}')">Simpan</button>
+        </div>
+      `);
+    }
+
+    function fieldHtml(f, value, record) {
+      if (f.type === 'image') {
+        const url = normalizeImageUrl(value);
+        return `
+          <div>
+            <label class="muted">${esc(f.label)}</label>
+            ${url ? `<img class="thumb" src="${esc(url)}" style="margin:6px 0;">` : ''}
+            <input id="fld_${f.key}" type="text" value="${esc(value || '')}" placeholder="URL gambar atau upload file">
+            <input id="file_${f.key}" type="file" accept="image/*">
+          </div>
+        `;
+      }
+
+      if (f.type === 'textarea') {
+        return `
+          <div>
+            <label class="muted">${esc(f.label)}</label>
+            <textarea id="fld_${f.key}">${esc(value || '')}</textarea>
+          </div>
+        `;
+      }
+
+      if (f.type === 'checkbox') {
+        return `
+          <div>
+            <label class="muted">
+              <input id="fld_${f.key}" type="checkbox" ${toBoolJs(value) ? 'checked' : ''} style="width:auto;">
+              ${esc(f.label)}
+            </label>
+          </div>
+        `;
+      }
+
+      if (f.type === 'select') {
+        let options = [];
+
+        if (f.optionsFrom === 'categories') {
+          options = state.categories.map(c => ({ value: c.id, label: c.name }));
+        } else if (Array.isArray(f.options)) {
+          options = f.options.map(o => ({ value: o, label: o }));
+        }
+
+        return `
+          <div>
+            <label class="muted">${esc(f.label)}</label>
+            <select id="fld_${f.key}">
+              ${options.map(o => `<option value="${esc(o.value)}" ${String(value) === String(o.value) ? 'selected' : ''}>${esc(o.label)}</option>`).join('')}
+            </select>
+          </div>
+        `;
+      }
+
+      if (f.type === 'password') {
+        return `
+          <div>
+            <label class="muted">${esc(f.label)}</label>
+            <input id="fld_${f.key}" type="password" placeholder="${record ? 'Kosongkan jika tidak diganti' : 'Password'}">
+          </div>
+        `;
+      }
+
+      return `
+        <div>
+          <label class="muted">${esc(f.label)}</label>
+          <input id="fld_${f.key}" type="${f.type || 'text'}" value="${esc(value || '')}">
+        </div>
+      `;
+    }
+
+    function fileToBase64(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(String(reader.result).split(',')[1]);
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function uploadFileToDrive(file) {
+      const base64 = await fileToBase64(file);
+      const res = await api('uploadImage', {
+        token: state.token,
+        base64,
+        contentType: file.type,
+        filename: file.name
+      });
+
+      if (!res.ok) throw new Error(res.error);
+      return res.url;
+    }
+
+    async function saveAdminForm(table, id) {
+      const schema = ADMIN_SCHEMA[table];
+      const data = {};
+
+      try {
+        for (const f of schema.formFields) {
+          const el = document.getElementById('fld_' + f.key);
+
+          if (f.type === 'image') {
+            const fileEl = document.getElementById('file_' + f.key);
+            let url = el ? el.value.trim() : '';
+
+            if (fileEl && fileEl.files && fileEl.files[0]) {
+              url = await uploadFileToDrive(fileEl.files[0]);
+            }
+
+            data[f.key] = normalizeImageUrl(url);
+          } else if (f.type === 'checkbox') {
+            data[f.key] = el ? el.checked : false;
+          } else if (f.type === 'password') {
+            const v = el ? el.value : '';
+            if (v) data[f.key] = v;
+          } else if (f.type === 'number') {
+            data[f.key] = Number(el ? el.value || 0 : 0);
+          } else {
+            data[f.key] = el ? el.value : '';
+          }
+        }
+
+        const res = await api('adminSave', {
+          token: state.token,
+          table,
+          id,
+          data
+        });
+
+        if (!res.ok) throw new Error(res.error);
+
+        toast(res.message || 'Data disimpan.');
+        closeModal();
+
+        if (['banners', 'categories', 'products', 'gallery'].includes(table)) {
+          await loadPublic();
+        }
+
+        await renderAdminTable(table, document.getElementById('adminBody'));
+      } catch (err) {
+        toast('Gagal menyimpan: ' + err.message);
+      }
+    }
+
+    async function deleteRecord(table, id) {
+      const ok = confirm('Yakin ingin menghapus data ini?');
+      if (!ok) return;
+
+      try {
+        const res = await api('adminDelete', {
+          token: state.token,
+          table,
+          id
+        });
+
+        if (!res.ok) throw new Error(res.error);
+
+        toast(res.message || 'Data dihapus.');
+
+        if (['banners', 'categories', 'products', 'gallery'].includes(table)) {
+          await loadPublic();
+        }
+
+        await renderAdminTable(table, document.getElementById('adminBody'));
+      } catch (err) {
+        toast('Gagal menghapus: ' + err.message);
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', init);
+  </script>
+</body>
+</html>
