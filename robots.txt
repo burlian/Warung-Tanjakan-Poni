@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://burlian.github.io/Warung-Tanjakan-Poni/sitemap.xml
